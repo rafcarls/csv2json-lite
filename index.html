@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Tool</title>
+
+    <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+    <div class="converter">
+        <div class="section">
+            <h3 class="title">CSV</h3>
+            <textarea class="field" id="csv-input" autocomplete="off"></textarea>
+            <div class="actions">
+                <button class="btn btn--convert" id="btn-convert-csv">Convert</button>
+                <button class="btn btn--clear" id="btn-clear">Clear</button>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3 class="title">JSON</h3>
+            <textarea class="field" id="json-output" autocomplete="off" readonly></textarea>
+            <div class="actions">
+                <button class="btn btn--copy" id="btn-copy-json">Copy</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="./assets/js/script.js"></script>
+</body>
+</html>
